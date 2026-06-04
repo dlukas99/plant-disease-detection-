@@ -1,0 +1,20 @@
+# Skupovi podataka (Dataset)
+plant_data/
+plant_data.zip
+plantdisease.zip
+
+# Istrenirani modeli (Teške datoteke)
+*.h5
+*.keras
+*.pkl
+
+# Python i VS Code smeće
+__pycache__/
+.pytest_cache/
+.vscode/
+.DS_Store
+
+# Virtualna okruženja (ako ih imaš)
+venv/
+.venv/
+env/
